@@ -18,11 +18,11 @@ Shared: `styles.css`, `site.js` (mobile menu + old hash redirects).
 - `images/` — team photos, creative matrix, abstract ladder PDF
 - `assets/wk10/` — sketches, presentation, review/test-plan/gantt PDFs
 - `assets/wk11/` — VPC boards, project plan images/PDF, low-fi prototype photo
-- `assets/wk12/` — business model canvas PNG, competitor map PNG/PDF, CAD parts image/ZIP, concept views & storyboard PNGs
+- `assets/wk12/` — business model canvas PNG/PDF, competitor map PNG/PDF, CAD parts image/ZIP, concept views & storyboard PNGs
 - `spinshelf-3d.html` — interactive 3D concept model
 - `screenshot-model-demo.png` — model demo screenshot (repo root)
 
-Missing optional files are omitted from the page (no broken placeholders): `business-model-canvas.pdf`, `3d-print.jpg`, `servo-test.jpg`.
+Missing optional files are omitted from the page (no broken placeholders): `3d-print.jpg`, `servo-test.jpg`.
 
 ## Preview
 
