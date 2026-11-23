@@ -3,41 +3,47 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>SpinShelf · DES INV 15</title>
+  <title>SpinShelf · Overview</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
+  <script src="site.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header">
-    <nav class="nav" aria-label="Page sections">
-      <a class="nav-brand" href="#hero">SpinShelf</a>
-      <ul class="nav-links">
+    <nav class="nav site-nav" aria-label="Primary">
+      <a class="nav-brand" href="index.html">SpinShelf</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav-links">Menu</button>
+      <ul id="site-nav-links" class="nav-links site-nav-links">
+        <li><a href="index.html" class="is-active">Overview</a></li>
+        <li><a href="research.html">Research</a></li>
+        <li><a href="design.html">Design</a></li>
+        <li><a href="testing.html">Testing</a></li>
+        <li><a href="plan.html">Plan</a></li>
+        <li><a href="archive.html">Archive</a></li>
+      </ul>
+    </nav>
+  </header>
+
+    <nav class="on-this-page" aria-label="On this page">
+      <div class="container">
+        <p class="otp-label">On this page</p>
+        <ul>
+        <li><a href="#latest">Latest update</a></li>
         <li><a href="#team">Team</a></li>
         <li><a href="#topic">Topic</a></li>
         <li><a href="#problem">Problem</a></li>
         <li><a href="#hmw">HMW</a></li>
         <li><a href="#persona">Persona</a></li>
-        <li><a href="#ladder">Ladder</a></li>
-        <li><a href="#matrix">Matrix</a></li>
-        <li><a href="#week10">Week 10 Update</a></li>
-        <li><a href="#sketches">Sketches</a></li>
-        <li><a href="#presentation">Presentation</a></li>
-        <li><a href="#project-plan">Project Plan</a></li>
-        <li><a href="#value-prop">Value Prop</a></li>
-        <li><a href="#prototyping">Prototyping</a></li>
-        <li><a href="#plan">Week 7 Plan</a></li>
-        <li><a href="#references">Earlier Research</a></li>
-      </ul>
+        </ul>
+      </div>
     </nav>
-  </header>
 
   <main id="main">
-    <!-- 1. Hero -->
-    <section id="hero" class="section section--hero">
+<section id="hero" class="section section--hero">
       <div class="hero-atmosphere" aria-hidden="true"></div>
       <div class="container hero-content">
         <p class="eyebrow">DES INV 15 · Fall 2026 · UC Berkeley</p>
@@ -47,7 +53,24 @@
     </section>
 
     <!-- 2. Team -->
-    <section id="team" class="section">
+
+    <section id="latest" class="section section--alt">
+      <div class="container">
+        <header class="section-header">
+          <h2>Latest update (Week 12)</h2>
+          <p>New this week: business model, competitor map, CAD progress, and a clearer project-plan status.</p>
+        </header>
+        <div class="latest-grid">
+          <a class="latest-card" href="research.html#business-model"><h3>Business Model</h3><p>Canvas + summary of segments, value, channels, and costs.</p></a>
+          <a class="latest-card" href="research.html#competitor-map"><h3>Competitor map</h3><p>Where SpinShelf sits versus lifts, remodels, and grabbers.</p></a>
+          <a class="latest-card" href="design.html#prototyping"><h3>Prototyping timeline</h3><p>From robotic-arm ideas to CAD at 1:8 scale.</p></a>
+          <a class="latest-card" href="design.html#model3d"><h3>3D concept model</h3><p>Interactive model plus downloadable CAD parts.</p></a>
+          <a class="latest-card" href="plan.html#project-plan"><h3>Plan status</h3><p>Done / in progress / not started across workstreams.</p></a>
+        </div>
+      </div>
+    </section>
+
+<section id="team" class="section">
       <div class="container">
         <header class="section-header">
           <h2>Team</h2>
@@ -95,7 +118,7 @@
     </section>
 
     <!-- 3. Project Topic -->
-    <section id="topic" class="section section--alt">
+<section id="topic" class="section section--alt">
       <div class="container">
         <header class="section-header">
           <h2>Project Topic</h2>
@@ -107,7 +130,7 @@
     </section>
 
     <!-- 4. Problem Description: problem only; no solutions -->
-    <section id="problem" class="section">
+<section id="problem" class="section">
       <div class="container">
         <header class="section-header">
           <h2>Problem Description</h2>
@@ -142,7 +165,7 @@
     </section>
 
     <!-- 5. How Might We -->
-    <section id="hmw" class="section section--alt">
+<section id="hmw" class="section section--alt">
       <div class="container">
         <header class="section-header">
           <h2>How Might We</h2>
@@ -158,7 +181,7 @@
     </section>
 
     <!-- 6. Persona -->
-    <section id="persona" class="section">
+<section id="persona" class="section">
       <div class="container">
         <header class="section-header">
           <h2>Persona</h2>
@@ -263,773 +286,11 @@
     </section>
 
     <!-- 7. Abstract Laddering -->
-    <section id="ladder" class="section section--alt">
-      <div class="container">
-        <header class="section-header">
-          <h2>Abstract Laddering</h2>
-          <p>From our Week 8 assignment: moving up and down from our initial How Might We.</p>
-        </header>
-
-        <div class="ladder-seed">
-          <p class="ladder-seed-label">Initial How might we?</p>
-          <p>HMW help wheelchair users safely retrieve everyday kitchen objects without leaning out of their chair or asking for help?</p>
-        </div>
-
-        <div class="ladder-board" aria-label="Abstract laddering board">
-          <div class="ladder-col">
-            <h3 class="ladder-col-title">Why ladder</h3>
-            <ol class="ladder-rungs ladder-rungs--why" reversed>
-              <li>
-                <span class="ladder-code">Why 1.3</span>
-                <span class="ladder-theme">Overall well-being</span>
-                <p>HMW improve the everyday independence of wheelchair users living at home?</p>
-              </li>
-              <li>
-                <span class="ladder-code">Why 1.2</span>
-                <span class="ladder-theme">Preventing injuries</span>
-                <p>HMW reduce risky leaning and stretching when wheelchair users reach in the kitchen?</p>
-              </li>
-              <li>
-                <span class="ladder-code">Why 1.1</span>
-                <span class="ladder-theme">Reducing physical risks</span>
-                <p>HMW minimize physical risks associated with everyday kitchen reaching from a wheelchair?</p>
-              </li>
-            </ol>
-            <ol class="ladder-rungs ladder-rungs--why" reversed>
-              <li>
-                <span class="ladder-code">Why 2.3</span>
-                <span class="ladder-theme">Quality of life</span>
-                <p>HMW improve quality of life for wheelchair users who want to cook independently?</p>
-              </li>
-              <li>
-                <span class="ladder-code">Why 2.2</span>
-                <span class="ladder-theme">Independent living</span>
-                <p>HMW enable wheelchair users to remain independent in their own kitchens?</p>
-              </li>
-              <li>
-                <span class="ladder-code">Why 2.1</span>
-                <span class="ladder-theme">Reducing dependence</span>
-                <p>HMW reduce wheelchair users’ reliance on others for everyday kitchen tasks?</p>
-              </li>
-            </ol>
-            <ol class="ladder-rungs ladder-rungs--why" reversed>
-              <li>
-                <span class="ladder-code">Why 3.3</span>
-                <span class="ladder-theme">Inclusive living environments</span>
-                <p>HMW create living environments that accommodate people of all physical abilities?</p>
-              </li>
-              <li>
-                <span class="ladder-code">Why 3.2</span>
-                <span class="ladder-theme">Accessible home living</span>
-                <p>HMW help kitchens adapt so wheelchair users can reach what they need?</p>
-              </li>
-              <li>
-                <span class="ladder-code">Why 3.1</span>
-                <span class="ladder-theme">Accessible household objects</span>
-                <p>HMW make everyday kitchen objects easier and safer for wheelchair users to access?</p>
-              </li>
-            </ol>
-          </div>
-
-          <div class="ladder-col">
-            <h3 class="ladder-col-title">How ladder</h3>
-            <ol class="ladder-rungs ladder-rungs--how">
-              <li>
-                <span class="ladder-code">How 1.1</span>
-                <span class="ladder-theme">Reducing risky movements</span>
-                <p>HMW reduce the need for wheelchair users to lean, stretch, or strain when retrieving kitchen objects?</p>
-              </li>
-              <li>
-                <span class="ladder-code">How 1.2</span>
-                <span class="ladder-theme">Assisted retrieval</span>
-                <p>HMW provide physical assistance for accessing objects in difficult locations?</p>
-              </li>
-              <li>
-                <span class="ladder-code">How 1.3</span>
-                <span class="ladder-theme">Robotic retrieval</span>
-                <p>HMW develop a robotic arm that safely retrieves objects from high shelves and low cabinets?</p>
-              </li>
-            </ol>
-            <ol class="ladder-rungs ladder-rungs--how">
-              <li>
-                <span class="ladder-code">How 2.1</span>
-                <span class="ladder-theme">Independent retrieval</span>
-                <p>HMW allow wheelchair users to retrieve kitchen objects without asking others for help?</p>
-              </li>
-              <li>
-                <span class="ladder-code">How 2.2</span>
-                <span class="ladder-theme">On-demand assistance</span>
-                <p>HMW create a device that retrieves requested objects whenever users need them?</p>
-              </li>
-              <li>
-                <span class="ladder-code">How 2.3</span>
-                <span class="ladder-theme">Voice-controlled assistance</span>
-                <p>HMW develop a voice-controlled robotic arm that retrieves common household objects on demand?</p>
-              </li>
-            </ol>
-            <ol class="ladder-rungs ladder-rungs--how">
-              <li>
-                <span class="ladder-code">How 3.1</span>
-                <span class="ladder-theme">Simplifying object access</span>
-                <p>HMW make retrieving household objects easier without requiring major home modifications?</p>
-              </li>
-              <li>
-                <span class="ladder-code">How 3.2</span>
-                <span class="ladder-theme">Compact assistive technology</span>
-                <p>HMW design a compact assistive device that operates safely within existing homes?</p>
-              </li>
-              <li>
-                <span class="ladder-code">How 3.3</span>
-                <span class="ladder-theme">Reliable gripping mechanism</span>
-                <p>HMW create a robotic gripping mechanism that safely handles objects of different shapes and weights?</p>
-              </li>
-            </ol>
-          </div>
-        </div>
-
-        <p class="source-link">
-          <a class="btn-download" href="images/abstract-ladder.pdf" target="_blank" rel="noopener noreferrer">Abstract laddering (PDF)</a>
-        </p>
-      </div>
-    </section>
-
-    <!-- 8. Creative Matrix -->
-    <section id="matrix" class="section">
-      <div class="container">
-        <header class="section-header">
-          <h2>Final Creative Matrix</h2>
-          <p>From our Week 9 workshop: ideas mapped across How Might We starters and enablers.</p>
-        </header>
-
-        <figure class="figure figure--matrix">
-          <div class="matrix-frame">
-            <img
-              src="images/creative-matrix.png"
-              alt="Creative matrix for SpinShelf with five HMW rows and five enabler columns filled with sticky-note ideas"
-              onerror="this.remove();"
-            />
-          </div>
-          <figcaption>
-            Creative matrix for <strong>SpinShelf</strong>: HMW starters × enablers (Smart home, Robotic arm, Temporary installments, Delivery robot, Other).
-          </figcaption>
-        </figure>
-
-        <div class="subsection">
-          <h3>Matrix axes</h3>
-          <div class="matrix-axes">
-            <div>
-              <h4>HMW statement starters (rows)</h4>
-              <ol>
-                <li>HMW reduce wheelchair users’ reliance on others for everyday kitchen tasks?</li>
-                <li>HMW enable wheelchair users to remain independent in their own kitchens?</li>
-                <li>HMW improve quality of life for wheelchair users who want to cook independently?</li>
-                <li>HMW allow wheelchair users to retrieve kitchen objects without asking others for help?</li>
-                <li>HMW create a device that retrieves requested objects whenever users need them?</li>
-              </ol>
-            </div>
-            <div>
-              <h4>Enablers (columns)</h4>
-              <ol>
-                <li>Smart home</li>
-                <li>Robotic arm</li>
-                <li>Temporary installments</li>
-                <li>Delivery robot</li>
-                <li>Other</li>
-              </ol>
-            </div>
-          </div>
-        </div>
-
-        <div class="subsection">
-          <h3>Selected ideas from the matrix</h3>
-          <ul class="idea-highlights">
-            <li>Voice-activated robotic arm that fetches items from high shelves</li>
-            <li>Telescoping / motorized reacher-grabber for everyday retrieval</li>
-            <li>Clip-on pull-down rail system for existing cabinets (no renovation)</li>
-            <li>Temporary step-free rotating carousel shelves inside cabinets</li>
-            <li>Plug-in or pole-mounted arm module that can move between rooms</li>
-            <li>Smart storage / voice-activated rotating shelves with labeled slots</li>
-            <li>Floor-picking claw robot and autonomous in-home delivery rover</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- Week 10 Update (latest updates first) -->
-    <section id="week10" class="section section--alt">
-      <div class="container">
-        <header class="section-header">
-          <h2>Week 10 Update</h2>
-          <p class="history-note">Target user later changed to wheelchair users (see Week 11 update).</p>
-          <p>After our Week 9 critique, we refined SpinShelf based on peer and instructor feedback and planned our first concept test with older adults.</p>
-        </header>
-
-        <div class="subsection">
-          <h3>What we heard</h3>
-          <ul class="wk10-list">
-            <li><strong>Liked:</strong> strong research and statistics, a clear focus on older adults' fall risk, the rotating-shelf concept, and pivoting from a robotic arm to a simpler design</li>
-            <li><strong>Wished:</strong> more explanation of the mechanism, better visuals, more clearly different from a lazy susan, a fix for the vertical reach problem, and less space taken up</li>
-          </ul>
-        </div>
-
-        <div class="subsection">
-          <h3>What we changed</h3>
-          <ul class="wk10-list">
-            <li>Moved SpinShelf to waist/counter height, so there's no reaching up or bending down</li>
-            <li>One labeled button per section that motor-rotates that section to the front</li>
-            <li>Safety features: slow rotation, auto-stop if something blocks it, a weight limit per section</li>
-            <li>Compact freestanding unit instead of a built-in cabinet, so no remodeling</li>
-            <li>A clearer mechanism diagram and more visual presentations going forward</li>
-          </ul>
-        </div>
-
-        <div class="subsection">
-          <h3>Rapid prototype</h3>
-          <p>
-            Cardboard SpinShelf on a lazy susan turntable at waist height, with large labeled paper buttons and real household items. Tested "Wizard of Oz" style: a teammate rotates it by hand when the user presses a button.
-          </p>
-        </div>
-
-        <div class="subsection">
-          <h3>Concept test plan</h3>
-          <p>
-            5–6 adults 65+ living at home, 20-min one-on-one sessions: intro + storyboard, hands-on tasks with the prototype, rating-scale survey + interview. Key questions: Is it easier than their current cabinets? Would they trust a motorized cabinet? Do the buttons, height, size and speed work for them?
-          </p>
-        </div>
-
-        <div class="subsection">
-          <h3>Week 10 plan (submitted)</h3>
-          <p>
-            Concept tests 11/10–11/15, final prototype build 11/16–11/29, final deliverables (prototype, video, poster, presentation) due 11/30.
-          </p>
-          <p class="download-row">
-            <a class="btn-download" href="assets/wk10/Team15_SpinShelf_Project_Plan_Gantt.pdf" target="_blank" rel="noopener noreferrer">Week 10 Gantt chart (PDF)</a>
-          </p>
-        </div>
-
-        <div class="subsection">
-          <h3>Documents</h3>
-          <div class="download-row">
-            <a class="btn-download" href="assets/wk10/Team15_SpinShelf_Project_Review_Report.pdf" target="_blank" rel="noopener noreferrer">Week 10 review report (PDF)</a>
-            <a class="btn-download" href="assets/wk10/Team15_SpinShelf_Concept_Test_Plan.pdf" target="_blank" rel="noopener noreferrer">Week 10 concept test plan (PDF)</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Concept Sketches & Storyboards -->
-    <section id="sketches" class="section">
-      <div class="container">
-        <header class="section-header">
-          <h2>Concept Sketches &amp; Storyboards</h2>
-          <p>Early SpinShelf drawings and storyboards from our ideation process.</p>
-        </header>
-
-        <div class="sketch-grid">
-          <figure class="figure sketch-card">
-            <a class="sketch-link" href="assets/wk10/spinshelf-sketches-1.png" target="_blank" rel="noopener noreferrer">
-              <img
-                src="assets/wk10/spinshelf-sketches-1.png"
-                alt="SpinShelf ecological concept storyboard sketches showing the product idea in a home context"
-              />
-            </a>
-            <figcaption>SpinShelf concept sketches</figcaption>
-          </figure>
-          <figure class="figure sketch-card">
-            <a class="sketch-link" href="assets/wk10/spinshelf-sketches-2.png" target="_blank" rel="noopener noreferrer">
-              <img
-                src="assets/wk10/spinshelf-sketches-2.png"
-                alt="Interaction storyboard of Margaret, a wheelchair user living alone, using SpinShelf's push-button panel at armrest height to rotate a shelf toward her"
-              />
-            </a>
-            <figcaption>Interaction storyboard: Margaret, a wheelchair user living alone, goes from struggling to reach the back of her cabinets to using SpinShelf's push-button panel at armrest height to rotate a shelf to her.</figcaption>
-          </figure>
-          <figure class="figure sketch-card">
-            <a class="sketch-link" href="assets/wk10/spinshelf-sketches-3.png" target="_blank" rel="noopener noreferrer">
-              <img
-                src="assets/wk10/spinshelf-sketches-3.png"
-                alt="Assistive motorized cabinet concept drawings for SpinShelf"
-              />
-            </a>
-            <figcaption>SpinShelf concept sketches</figcaption>
-          </figure>
-        </div>
-
-        <p class="download-row">
-          <a class="btn-download" href="assets/wk10/Team15_SpinShelf_Sketches_Storyboards.pdf" target="_blank" rel="noopener noreferrer">Week 10 sketches &amp; storyboards (PDF)</a>
-        </p>
-      </div>
-    </section>
-
-    <!-- Project Presentation -->
-    <section id="presentation" class="section section--alt">
-      <div class="container">
-        <header class="section-header">
-          <h2>Project Presentation</h2>
-          <p>Week 9 team slides for SpinShelf.</p>
-        </header>
-
-        <p class="download-row">
-          <a class="btn-download" href="assets/wk10/Team15_SpinShelf.pdf" target="_blank" rel="noopener noreferrer">Week 9 presentation (PDF)</a>
-        </p>
-      </div>
-    </section>
-
-    <!-- Week 11: Project Plan -->
-    <section id="project-plan" class="section">
-      <div class="container">
-        <header class="section-header">
-          <h2>Project Plan</h2>
-          <p>Current project plan. Our plan covers Weeks 10–14 and takes SpinShelf from a cardboard rapid prototype to a working final prototype, video, poster and presentation (due 11/30). We track our weekly progress against this plan.</p>
-        </header>
-
-        <p class="callout-note"><strong>Update (Week 11):</strong> after discussing with our instructor, we changed our target users from older adults to wheelchair users. Tasks are unchanged.</p>
-
-        <div class="sketch-grid sketch-grid--two">
-          <figure class="figure sketch-card">
-            <a class="sketch-link" href="assets/wk11/project-plan-gantt.png" target="_blank" rel="noopener noreferrer">
-              <img src="assets/wk11/project-plan-gantt.png" alt="Current project plan Gantt chart covering SpinShelf work across Weeks 10 to 14" />
-            </a>
-            <figcaption>Current project plan: Gantt chart, Weeks 10–14</figcaption>
-          </figure>
-          <figure class="figure sketch-card">
-            <a class="sketch-link" href="assets/wk11/project-plan-tasklist.png" target="_blank" rel="noopener noreferrer">
-              <img src="assets/wk11/project-plan-tasklist.png" alt="Current project plan task list with owners, dates and dependencies for SpinShelf" />
-            </a>
-            <figcaption>Current project plan: task list with owners, dates and dependencies</figcaption>
-          </figure>
-        </div>
-
-        <p class="download-row">
-          <a class="btn-download" href="assets/wk11/SpinShelf_Project_Plan.pdf" target="_blank" rel="noopener noreferrer">Current project plan (PDF)</a>
-        </p>
-
-        <div class="subsection">
-          <h3>Key milestones</h3>
-          <div class="table-wrap">
-            <table>
-              <thead>
-                <tr>
-                  <th scope="col">Date</th>
-                  <th scope="col">Milestone</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td>Mon 11/09</td>
-                  <td>Rapid &amp; low-fi prototype, Project Review Report, Concept Test Plan, Project Plan</td>
-                </tr>
-                <tr>
-                  <td>Mon 11/16</td>
-                  <td>Competitor study due</td>
-                </tr>
-                <tr>
-                  <td>Mon 11/30</td>
-                  <td>Final deliverables: final prototype, 3-min video, poster, presentation</td>
-                </tr>
-                <tr>
-                  <td>Tue 12/01 – Fri 12/04</td>
-                  <td>Final web page update</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-
-        <div class="subsection">
-          <h3>Team responsibilities</h3>
-          <div class="table-wrap">
-            <table>
-              <thead>
-                <tr>
-                  <th scope="col">Workstream</th>
-                  <th scope="col">Owner</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td>Project Review Report, test analysis, final presentation slides</td>
-                  <td>Aadi</td>
-                </tr>
-                <tr>
-                  <td>Rotation mechanism + button control, parts, safety testing</td>
-                  <td>Aadi</td>
-                </tr>
-                <tr>
-                  <td>Concept Test Plan, prototype layout &amp; materials</td>
-                  <td>Minseo</td>
-                </tr>
-                <tr>
-                  <td>Body/enclosure (seated reach height), 3-min video</td>
-                  <td>Minseo</td>
-                </tr>
-                <tr>
-                  <td>Weekly progress reports</td>
-                  <td>Minseo</td>
-                </tr>
-                <tr>
-                  <td>Project Plan (Gantt), competitor study, poster</td>
-                  <td>Leo</td>
-                </tr>
-                <tr>
-                  <td>Weekly web page updates</td>
-                  <td>Leo</td>
-                </tr>
-                <tr>
-                  <td>Building the prototype, concept tests, final polish, rehearsals</td>
-                  <td>Whole team</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Week 11: Value Proposition Canvas -->
-    <section id="value-prop" class="section section--alt">
-      <div class="container">
-        <header class="section-header">
-          <h2>Value Proposition Canvas</h2>
-          <p>We consolidated our individual customer profiles into one team profile, then mapped SpinShelf's products, pain relievers and gain creators against it to check the fit.</p>
-        </header>
-
-        <div class="vpc-boards">
-          <figure class="figure sketch-card">
-            <a class="sketch-link" href="assets/wk11/customer-profile.png" target="_blank" rel="noopener noreferrer">
-              <img src="assets/wk11/customer-profile.png" alt="Customer profile board showing jobs, pains and gains" />
-            </a>
-            <figcaption>Customer Profile: Jobs, Pains, Gains</figcaption>
-          </figure>
-          <figure class="figure sketch-card">
-            <a class="sketch-link" href="assets/wk11/value-map.png" target="_blank" rel="noopener noreferrer">
-              <img src="assets/wk11/value-map.png" alt="Value map board showing products and services, pain relievers and gain creators" />
-            </a>
-            <figcaption>Value Map: Products &amp; Services, Pain Relievers, Gain Creators</figcaption>
-          </figure>
-        </div>
-
-        <div class="subsection">
-          <h3>Customer Profile</h3>
-          <ul class="wk10-list">
-            <li><strong>Customer jobs:</strong> Get everyday kitchen items on my own · Cook a full meal independently · Put things back after cooking or shopping · Keep the kitchen organized · Live independently</li>
-            <li><strong>Pains:</strong> Upper cabinets out of reach when seated · Leaning out of the chair feels unstable · Have to ask others for help · Items at the back of deep shelves · Remodels are costly / not allowed for renters · Grabbers drop heavy or round items · Counters cluttered with everything</li>
-            <li><strong>Gains:</strong> Do everything in the kitchen without help · Reach any item quickly, no stretching · Feel safe and in control · Fits existing kitchen, no renovation · Looks like normal furniture · Affordable · Clear, organized counters</li>
-          </ul>
-        </div>
-
-        <div class="subsection">
-          <h3>Value Map</h3>
-          <ul class="wk10-list">
-            <li><strong>Products &amp; services:</strong> Rotating shelf carousel with motor · Push-button panel at armrest height · Color-coded section buttons with icons · Open knee space for a wheelchair · Soft-start / soft-stop motor · Obstacle sensor that pauses rotation · Plug-in power, sits against any wall · Removable bins you can lift out · Setup + labeling help at delivery</li>
-            <li><strong>Pain relievers:</strong> No standing on step stools · No twisting or stretching to reach · Less risk of falls in the kitchen · Heavy items stay low, not overhead · No forgetting what's in the back · No waiting for a caregiver to grab things · Works without landlord approval · Fingers and sleeves safe from moving parts</li>
-            <li><strong>Gain creators:</strong> Cook your own meals on your own time · Everything visible at a glance · Learn it in under a minute · Fits in with the rest of the kitchen · Moves with you if you relocate · Family worries less · Can add more sections later · Quiet enough to use at night</li>
-          </ul>
-        </div>
-
-        <div class="subsection">
-          <h3>How they fit</h3>
-          <div class="table-wrap">
-            <table>
-              <thead>
-                <tr>
-                  <th scope="col">Customer need</th>
-                  <th scope="col">How SpinShelf addresses it</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td>Upper cabinets out of reach when seated</td>
-                  <td>Push-button panel at armrest height; no standing on step stools</td>
-                </tr>
-                <tr>
-                  <td>Leaning out of the chair feels unstable</td>
-                  <td>No twisting or stretching to reach; less risk of falls</td>
-                </tr>
-                <tr>
-                  <td>Items at the back of deep shelves</td>
-                  <td>Rotating carousel brings the section to you; no forgetting what's in the back</td>
-                </tr>
-                <tr>
-                  <td>Have to ask others for help</td>
-                  <td>No waiting for a caregiver to grab things; cook your own meals on your own time</td>
-                </tr>
-                <tr>
-                  <td>Remodels are costly / not allowed for renters</td>
-                  <td>Plug-in power, sits against any wall; works without landlord approval</td>
-                </tr>
-                <tr>
-                  <td>Grabbers drop heavy or round items</td>
-                  <td>Heavy items stay low, not overhead; removable bins you can lift out</td>
-                </tr>
-                <tr>
-                  <td>Feel safe and in control</td>
-                  <td>Soft-start / soft-stop motor; obstacle sensor; fingers and sleeves safe</td>
-                </tr>
-                <tr>
-                  <td>Fits existing kitchen / looks like normal furniture</td>
-                  <td>Fits in with the rest of the kitchen; moves with you if you relocate</td>
-                </tr>
-                <tr>
-                  <td>Clear, organized counters</td>
-                  <td>Color-coded sections; everything visible at a glance</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Week 11: Prototyping Process -->
-    <section id="prototyping" class="section">
-      <div class="container">
-        <header class="section-header">
-          <h2>Prototyping Process</h2>
-          <p>After our Week 9 critique, we refined the concept and built a rapid, low-fidelity prototype to learn from users before building the motorized version.</p>
-        </header>
-
-        <div class="subsection">
-          <h3>Step 1: Who we're designing for (updated)</h3>
-          <p>
-            We originally targeted older adults living alone. After talking with our instructor, we changed our target users to <strong>wheelchair users</strong>. Reaching isn't a major pain point for most older adults, but for wheelchair users, high and deep cabinets are a daily barrier they can't work around.
-          </p>
-          <div class="hmw-callout" role="note">
-            <p>How might we help wheelchair users reach everyday kitchen items on their own, without leaning out of their chair or asking for help?</p>
-          </div>
-        </div>
-
-        <div class="subsection">
-          <h3>Step 2: What we changed after critique</h3>
-          <div class="table-wrap">
-            <table>
-              <thead>
-                <tr>
-                  <th scope="col">Improvement</th>
-                  <th scope="col">Why</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td>Put SpinShelf at seated reach height, with buttons at armrest height and open knee space</td>
-                  <td>Reviewers said a sideways-spinning shelf doesn't fix reaching up, and a low placement still means bending. At seated reach height a wheelchair user can pull up close and reach in without leaning out of the chair.</td>
-                </tr>
-                <tr>
-                  <td>One labeled button per section that rotates it to the front with a motor</td>
-                  <td>Reviewers said it felt too close to a lazy susan. One button press brings the item to you with no reaching or searching.</td>
-                </tr>
-                <tr>
-                  <td>Safety features: slow rotation, auto-stop if blocked, weight limit per section</td>
-                  <td>The most common question was how the mechanism works and safely holds objects. Safety features make it predictable and easier to trust.</td>
-                </tr>
-                <tr>
-                  <td>Compact freestanding unit instead of a built-in cabinet</td>
-                  <td>Size and installation concerns. A freestanding unit needs no remodeling.</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-
-        <div class="subsection">
-          <h3>Step 3: What we need to learn</h3>
-          <ol class="wk10-list">
-            <li>Is it easier than how they get items now?</li>
-            <li>Would they trust a motorized cabinet and feel comfortable using it?</li>
-            <li>Are the buttons easy to see, read and press?</li>
-            <li>Do the height, size and knee clearance work from a wheelchair?</li>
-            <li>Does the rotation speed feel safe?</li>
-            <li>What would they store in it?</li>
-          </ol>
-        </div>
-
-        <div class="subsection">
-          <h3>Step 4: How we prototyped it</h3>
-          <ul class="wk10-list">
-            <li><strong>Look-like:</strong> a cardboard model at seated reach height showing the overall size, sections and button layout.</li>
-            <li><strong>Function-like ("Wizard of Oz"):</strong> when the user presses a button, a teammate rotates the shelf by hand to imitate the motor. This tests the interaction and trust without building the servo system yet.</li>
-          </ul>
-          <p><strong>Materials:</strong> cardboard or foam board, a lazy susan turntable, a box or small table as a stand (to bring it to seated reach height), large printed paper buttons with section labels, tape or hot glue, and real household items (a mug, spices, a cereal box).</p>
-          <p><strong>Build:</strong> divide a cardboard cylinder into sections → mount it on the turntable → set it on the stand → attach a labeled button for each section → fill it with everyday items. Takes a few hours.</p>
-
-          <figure class="figure figure--prototype">
-            <a class="sketch-link" href="assets/wk11/lowfi-prototype.jpg" target="_blank" rel="noopener noreferrer">
-              <img src="assets/wk11/lowfi-prototype.jpg" alt="Rapid low-fidelity cardboard SpinShelf prototype with a rotating compartment reached through the front opening" />
-            </a>
-            <figcaption>Our rapid, low-fidelity cardboard prototype. The rotating compartment is reached through the front opening.</figcaption>
-          </figure>
-        </div>
-
-        <div class="subsection">
-          <h3>Next: Final prototype</h3>
-          <p>
-            Next, we'll use what we learn from testing this prototype to finalize the design and build the working version: servo-driven rotation, push-button control, an enclosure at seated reach height with knee clearance, and safety testing (slow speed, auto-stop).
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- Collaborative Plan (Week 7 original) -->
-    <section id="plan" class="section">
-      <div class="container">
-        <header class="section-header">
-          <h2>Collaborative Plan</h2>
-          <p>Week 7 - original plan</p>
-          <p class="history-note">Target user later changed to wheelchair users (see Week 11 update).</p>
-          <p>How we work together across the semester.</p>
-        </header>
-
-        <div class="subsection">
-          <h3>Team Roles</h3>
-          <div class="table-wrap">
-            <table>
-              <thead>
-                <tr>
-                  <th scope="col">Name</th>
-                  <th scope="col">Focus</th>
-                  <th scope="col">Responsibilities</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td>Minseo</td>
-                  <td>Technical · hardware</td>
-                  <td>Hardware exploration, physical/interaction prototyping, technical feasibility for reaching/fetching aids; helps with user testing of physical concepts</td>
-                </tr>
-                <tr>
-                  <td>Leo</td>
-                  <td>Technical · hardware</td>
-                  <td>Hardware exploration, build/iterate physical prototypes alongside Minseo; supports testing and technical documentation</td>
-                </tr>
-                <tr>
-                  <td>Aadi</td>
-                  <td>Software · business &amp; management</td>
-                  <td>Project coordination, timeline &amp; deliverables, website and presentation, secondary research synthesis, stakeholder/business framing</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-          <p class="table-note">Everyone still joins interviews, ideation, and testing. Minseo and Leo lead the technical and hardware work. Aadi leads coordination, the website, and management.</p>
-        </div>
-
-        <div class="subsection">
-          <h3>Timeline</h3>
-          <div class="table-wrap">
-            <table>
-              <thead>
-                <tr>
-                  <th scope="col">Week</th>
-                  <th scope="col">Milestone</th>
-                  <th scope="col">Owner</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td>Oct 19 to Oct 25</td>
-                  <td>Finalize topic, problem description, HMW, website v1</td>
-                  <td>All / Aadi (site + coordination)</td>
-                </tr>
-                <tr>
-                  <td>Oct 26 to Nov 1</td>
-                  <td>Secondary research + interview 3 to 5 older adults or caregivers</td>
-                  <td>All (Aadi coordinates)</td>
-                </tr>
-                <tr>
-                  <td>Nov 2 to Nov 8</td>
-                  <td>Synthesize findings, personas, refine HMW</td>
-                  <td>All</td>
-                </tr>
-                <tr>
-                  <td>Nov 9 to Nov 15</td>
-                  <td>Ideation and concept selection</td>
-                  <td>All (Minseo + Leo weigh technical feasibility)</td>
-                </tr>
-                <tr>
-                  <td>Nov 16 to Nov 22</td>
-                  <td>Low-fidelity prototypes</td>
-                  <td>Minseo + Leo (Aadi supports docs/site)</td>
-                </tr>
-                <tr>
-                  <td>Nov 23 to Nov 29</td>
-                  <td>User testing + iteration (Thanksgiving week, lighter load)</td>
-                  <td>All (Minseo + Leo run prototype tests; Aadi organizes)</td>
-                </tr>
-                <tr>
-                  <td>Nov 30 to Dec 6</td>
-                  <td>Final prototype, website update, presentation prep</td>
-                  <td>All (Aadi owns site/presentation polish; Minseo + Leo own final prototype)</td>
-                </tr>
-                <tr>
-                  <td>Final week</td>
-                  <td>Final presentation</td>
-                  <td>All</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-
-        <div class="subsection">
-          <h3>Communication &amp; Norms</h3>
-          <ul class="norm-list">
-            <li>Meet weekly in person plus a quick mid-week check-in</li>
-            <li>Group chat for day-to-day communication; respond within 24 hours</li>
-            <li>Shared Google Drive folder for all research, notes, and files</li>
-            <li>Decisions by discussion and consensus; Aadi breaks ties if stuck</li>
-            <li>If someone can't meet a deadline, flag it at least 48 hours early</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- References -->
-    <section id="references" class="section section--alt">
-      <div class="container">
-        <header class="section-header">
-          <h2>Earlier research (older adults)</h2>
-          <p>Sources from our earlier older-adult research phase, kept for project history.</p>
-        </header>
-        <ol class="references">
-          <li id="ref-1">
-            Centers for Disease Control and Prevention. (n.d.).
-            <em>Older Adult Falls Data</em>.
-            <a href="https://www.cdc.gov/falls/data-research/index.html" target="_blank" rel="noopener noreferrer">https://www.cdc.gov/falls/data-research/index.html</a>
-          </li>
-          <li id="ref-2">
-            National Safety Council. (n.d.).
-            <em>Older Adult Falls: Injury Facts</em>.
-            <a href="https://injuryfacts.nsc.org/home-and-community/safety-topics/older-adult-falls/" target="_blank" rel="noopener noreferrer">https://injuryfacts.nsc.org/home-and-community/safety-topics/older-adult-falls/</a>
-          </li>
-          <li id="ref-3">
-            AARP. (2024).
-            <em>2024 Home and Community Preferences Survey</em>.
-            <a href="https://www.aarp.org/home-family/your-home/info-2024/home-community-preferences-survey.html" target="_blank" rel="noopener noreferrer">https://www.aarp.org/home-family/your-home/info-2024/home-community-preferences-survey.html</a>
-          </li>
-          <li id="ref-4">
-            <em>Circumstances and consequences of falls in community-dwelling older women</em>. University of Minnesota.
-            <a href="https://experts.umn.edu/en/publications/circumstances-and-consequences-of-falls-in-community-dwelling-old/" target="_blank" rel="noopener noreferrer">https://experts.umn.edu/en/publications/circumstances-and-consequences-of-falls-in-community-dwelling-old/</a>
-          </li>
-          <li id="ref-5">
-            Stevens, J. A., Mahoney, J. E., &amp; Ehrenreich, H. (2014).
-            Circumstances and outcomes of falls among high risk community-dwelling older adults.
-            <em>Injury Epidemiology</em> (BMC).
-            <a href="https://injepijournal.biomedcentral.com/articles/10.1186/2197-1714-1-5" target="_blank" rel="noopener noreferrer">https://injepijournal.biomedcentral.com/articles/10.1186/2197-1714-1-5</a>
-          </li>
-          <li id="ref-6">
-            Pew Research Center. (2025).
-            <em>A smaller share of older U.S. adults live alone today than in 1990</em>.
-            <a href="https://www.pewresearch.org/short-reads/2025/12/04/a-smaller-share-of-older-us-adults-live-alone-today-than-in-1990/" target="_blank" rel="noopener noreferrer">https://www.pewresearch.org/short-reads/2025/12/04/a-smaller-share-of-older-us-adults-live-alone-today-than-in-1990/</a>
-          </li>
-        </ol>
-      </div>
-    </section>
-
   </main>
 
-  <!-- 8. Footer -->
   <footer class="site-footer">
     <div class="container">
-      <p>DES INV 15 · Design Methodology · Fall 2026 · UC Berkeley</p>
+      <p>DES INV 15 · Design Methodology · Fall 2026 · UC Berkeley · SpinShelf</p>
     </div>
   </footer>
 </body>
