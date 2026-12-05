@@ -34,9 +34,14 @@ header{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px}
 h1{font-family:var(--display);font-weight:700;font-size:clamp(26px,4.5vw,36px);line-height:1.1;margin:0;text-wrap:balance}
 header p{margin:0;color:var(--muted);font-size:15px}
 .stage{position:relative;background:var(--stage);border:1px solid var(--line);border-radius:14px;overflow:hidden}
-canvas{display:block;width:100%;height:min(62vh,560px);min-height:340px;touch-action:none;cursor:grab}
-canvas:active{cursor:grabbing}
-.hint{position:absolute;top:10px;right:12px;font-size:12.5px;color:var(--muted);background:color-mix(in srgb,var(--card) 80%,transparent);padding:3px 9px;border-radius:99px}
+canvas{display:block;width:100%;height:min(62vh,560px);min-height:340px;touch-action:pan-y;cursor:default}
+.stage.is-active canvas{touch-action:none;cursor:grab}
+.stage.is-active canvas:active{cursor:grabbing}
+.hint{position:absolute;top:10px;right:12px;font-size:12.5px;color:var(--muted);background:color-mix(in srgb,var(--card) 80%,transparent);padding:3px 9px;border-radius:99px;z-index:2;pointer-events:none}
+.interact-overlay{position:absolute;inset:0;z-index:3;display:flex;align-items:center;justify-content:center;padding:24px;border:0;background:color-mix(in srgb,var(--stage) 55%,transparent);backdrop-filter:blur(1px);cursor:pointer;font:600 16px var(--body);color:var(--ink)}
+.interact-overlay span{background:color-mix(in srgb,var(--card) 92%,transparent);border:1px solid var(--line);border-radius:12px;padding:12px 18px;max-width:28rem;text-align:center;box-shadow:0 8px 28px rgba(0,0,0,.08)}
+.stage.is-active .interact-overlay{display:none}
+.stage.is-active .hint{opacity:.85}
 .err{position:absolute;inset:0;display:none;align-items:center;justify-content:center;padding:24px;text-align:center;color:var(--muted)}
 .caption{display:flex;gap:14px;align-items:center;padding:12px 16px;background:var(--card);border-top:1px solid var(--line);min-height:76px}
 .step{font-family:var(--display);font-weight:700;font-size:15px;color:var(--accent);white-space:nowrap;font-variant-numeric:tabular-nums}
@@ -80,9 +85,10 @@ button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:
     <p>Helping wheelchair users reach everyday kitchen items on their own. Team 15 concept model.</p>
   </header>
 
-  <section class="stage" aria-label="3D model of SpinShelf">
-    <canvas id="gl" aria-label="Interactive 3D model. Drag to rotate, scroll or pinch to zoom."></canvas>
-    <div class="hint">Drag to rotate · scroll or pinch to zoom</div>
+  <section class="stage" id="stage" aria-label="3D model of SpinShelf">
+    <canvas id="gl" aria-label="Interactive 3D model. Click to interact, then drag to rotate. Use Ctrl or Cmd + scroll to zoom, or scroll after click-to-interact."></canvas>
+    <button type="button" class="interact-overlay" id="interact"><span>Click to interact · plain scroll keeps moving the page · Ctrl/Cmd + scroll zooms</span></button>
+    <div class="hint" id="hint">Click to interact · Ctrl/Cmd + scroll to zoom</div>
     <div class="err" id="err">This browser could not start the 3D view (WebGL is off). Open the page in Chrome, Safari or Edge.</div>
     <div class="bar"><i id="prog"></i></div>
     <div class="caption" aria-live="polite">
@@ -342,16 +348,47 @@ function setPlace(p){S.place=p;$('pc').setAttribute('aria-pressed',String(p==='c
 $('pc').onclick=()=>{setPlace('corner');setStatus('SpinShelf is in the kitchen corner. Walls block the back and the left side.');};
 $('pw').onclick=()=>{setPlace('wall');setStatus('SpinShelf is against the kitchen wall. The wall blocks the back.');};
 
-/* camera */
+/* camera — page scroll wins until click-to-interact; Ctrl/Cmd+scroll can zoom anytime */
+const stage=document.getElementById('stage');
+const interactBtn=document.getElementById('interact');
+const hintEl=document.getElementById('hint');
+let camActive=false;
+function setCamActive(on){
+  camActive=on;
+  stage.classList.toggle('is-active',on);
+  if(on){
+    hintEl.textContent='Drag to rotate · scroll or pinch to zoom · Esc exits';
+    cv.focus({preventScroll:true});
+  }else{
+    hintEl.textContent='Click to interact · Ctrl/Cmd + scroll to zoom';
+    ptrs.clear();pinch=0;
+  }
+}
+interactBtn.addEventListener('click',()=>setCamActive(true));
+window.addEventListener('keydown',e=>{if(e.key==='Escape')setCamActive(false);});
+window.addEventListener('message',e=>{
+  if(e&&e.data&&e.data.type==='spinshelf-arm-camera')setCamActive(true);
+});
 const ptrs=new Map();let pinch=0;
-cv.addEventListener('pointerdown',e=>{cv.setPointerCapture(e.pointerId);ptrs.set(e.pointerId,[e.clientX,e.clientY]);S.userCam=true;});
-cv.addEventListener('pointermove',e=>{if(!ptrs.has(e.pointerId))return;const p=ptrs.get(e.pointerId);
+cv.addEventListener('pointerdown',e=>{
+  if(!camActive)return;
+  cv.setPointerCapture(e.pointerId);ptrs.set(e.pointerId,[e.clientX,e.clientY]);S.userCam=true;
+});
+cv.addEventListener('pointermove',e=>{
+  if(!camActive||!ptrs.has(e.pointerId))return;const p=ptrs.get(e.pointerId);
   if(ptrs.size===1){S.yaw-=(e.clientX-p[0])*.008;S.pitch=Math.max(-.05,Math.min(1.3,S.pitch+(e.clientY-p[1])*.006));}
   ptrs.set(e.pointerId,[e.clientX,e.clientY]);
-  if(ptrs.size===2){const a=[...ptrs.values()],d=Math.hypot(a[0][0]-a[1][0],a[0][1]-a[1][1]);if(pinch)S.dist=Math.max(1.6,Math.min(6,S.dist*pinch/d));pinch=d;}});
+  if(ptrs.size===2){const a=[...ptrs.values()],d=Math.hypot(a[0][0]-a[1][0],a[0][1]-a[1][1]);if(pinch)S.dist=Math.max(1.6,Math.min(6,S.dist*pinch/d));pinch=d;}
+});
 const up=e=>{ptrs.delete(e.pointerId);pinch=0;};
 cv.addEventListener('pointerup',up);cv.addEventListener('pointercancel',up);
-cv.addEventListener('wheel',e=>{e.preventDefault();S.dist=Math.max(1.6,Math.min(6,S.dist*(1+Math.sign(e.deltaY)*.08)));S.userCam=true;},{passive:false});
+cv.addEventListener('wheel',e=>{
+  const zoomChord=e.ctrlKey||e.metaKey;
+  if(!camActive&&!zoomChord)return; /* plain wheel scrolls the page */
+  e.preventDefault();
+  S.dist=Math.max(1.6,Math.min(6,S.dist*(1+Math.sign(e.deltaY)*.08)));
+  S.userCam=true;
+},{passive:false});
 
 /* ---------- demo ---------- */
 const demo={on:false,i:0,t:0};

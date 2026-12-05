@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SpinShelf · Team</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav site-nav" aria-label="Primary">
+      <a class="nav-brand" href="index.html">SpinShelf</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav-links">Menu</button>
+      <ul id="site-nav-links" class="nav-links site-nav-links">
+        <li><a href="index.html">Overview</a></li>
+        <li><a href="research.html">Research</a></li>
+        <li><a href="design.html">Design</a></li>
+        <li><a href="prototyping.html">Prototyping</a></li>
+        <li><a href="testing.html">Testing</a></li>
+        <li><a href="video.html">Video</a></li>
+        <li><a href="team.html" class="is-active">Team</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <nav class="on-this-page" aria-label="On this page">
+    <div class="container">
+      <p class="otp-label">On this page</p>
+      <ul>
+        <li><a href="#members">Members</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="main">
+    <section class="page-intro section">
+      <div class="container">
+        <h1>Team</h1>
+        <p>DES INV 15 · Fall 2026 · UC Berkeley · Team 15 — SpinShelf.</p>
+      </div>
+    </section>
+
+    <section id="members" class="section section--alt">
+      <div class="container">
+        <header class="section-header">
+          <h2>Members</h2>
+          <p>Hardware and software / management roles across the semester.</p>
+        </header>
+        <div class="team-grid">
+          <article class="team-card">
+            <div class="media-placeholder media-placeholder--round" data-label="Photo">
+              <img src="images/minseo.jpg" alt="Portrait of Minseo" onerror="this.remove();" />
+            </div>
+            <h3>Minseo</h3>
+            <p class="muted">Technical · hardware focus</p>
+          </article>
+          <article class="team-card">
+            <div class="media-placeholder media-placeholder--round" data-label="Photo">
+              <img src="images/leo.jpg" alt="Portrait of Leo" onerror="this.remove();" />
+            </div>
+            <h3>Leo</h3>
+            <p class="muted">Technical · hardware focus</p>
+          </article>
+          <article class="team-card">
+            <div class="media-placeholder media-placeholder--round" data-label="Photo">
+              <img src="images/aadi.jpg" alt="Portrait of Aadi" onerror="this.remove();" />
+            </div>
+            <h3>Aadi</h3>
+            <p class="muted">Software · business &amp; management focus</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <nav class="story-nav" aria-label="Continue reading">
+        <a class="story-prev" href="video.html">
+          <span class="story-dir">Previous</span>
+          <span>Video</span>
+        </a>
+        <a class="story-next" href="index.html">
+          <span class="story-dir">Back</span>
+          <span>Overview</span>
+        </a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>DES INV 15 · Design Methodology · Fall 2026 · UC Berkeley · SpinShelf</p>
+      <nav class="footer-nav" aria-label="Secondary">
+        <a href="archive.html">Archive</a>
+        <a href="plan.html">Project plan</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

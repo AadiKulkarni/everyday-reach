@@ -21,32 +21,41 @@
         <li><a href="index.html">Overview</a></li>
         <li><a href="research.html">Research</a></li>
         <li><a href="design.html">Design</a></li>
+        <li><a href="prototyping.html">Prototyping</a></li>
         <li><a href="testing.html" class="is-active">Testing</a></li>
-        <li><a href="plan.html">Plan</a></li>
-        <li><a href="archive.html">Archive</a></li>
+        <li><a href="video.html">Video</a></li>
+        <li><a href="team.html">Team</a></li>
       </ul>
     </nav>
   </header>
 
-    <nav class="on-this-page" aria-label="On this page">
-      <div class="container">
-        <p class="otp-label">On this page</p>
-        <ul>
+  <nav class="on-this-page" aria-label="On this page">
+    <div class="container">
+      <p class="otp-label">On this page</p>
+      <ul>
         <li><a href="#concept-test">Concept test plan</a></li>
-        </ul>
-      </div>
-    </nav>
+        <li><a href="#test-results">Results</a></li>
+        <li><a href="#design-changes">Design changes</a></li>
+      </ul>
+    </div>
+  </nav>
 
   <main id="main">
+    <section class="page-intro section" id="testing">
+      <div class="container">
+        <h1>Testing</h1>
+        <p>Concept test plan plus seated-reach proxy results from the cardboard Wizard-of-Oz prototype.</p>
+      </div>
+    </section>
 
-    <section id="concept-test" class="section">
+    <section id="concept-test" class="section section--alt">
       <div class="container">
         <header class="section-header">
           <h2>Concept test plan</h2>
           <p>From our Week 10 plan, updated for wheelchair users in Week 11.</p>
         </header>
-        <p>
-          5–6 wheelchair users living at home, 20-min one-on-one sessions: intro + storyboard, hands-on tasks with the prototype, rating-scale survey + interview. Key questions: Is it easier than how they get items now? Would they trust a motorized cabinet? Do the buttons, height, size, knee clearance and speed work from a wheelchair?
+        <p class="measure">
+          Planned: 5–6 wheelchair users living at home, 20-min one-on-one sessions: intro + storyboard, hands-on tasks with the prototype, rating-scale survey + interview. Key questions: Is it easier than how they get items now? Would they trust a motorized cabinet? Do the buttons, height, size, knee clearance and speed work from a wheelchair?
         </p>
         <p class="download-row">
           <a class="btn-download" href="assets/wk10/Team15_SpinShelf_Concept_Test_Plan.pdf" target="_blank" rel="noopener noreferrer">Week 10 concept test plan (PDF)</a>
@@ -55,11 +64,159 @@
       </div>
     </section>
 
+    <section id="test-results" class="section">
+      <div class="container">
+        <header class="section-header">
+          <h2>Results</h2>
+          <p>Proxy seated-reach sessions with the cardboard Wizard-of-Oz prototype.</p>
+        </header>
+
+        <div class="callout-note">
+          <strong>Important limitation:</strong> We tested with <strong>3 participants in rolling office chairs</strong> to simulate seated reach.
+          These were <strong>not wheelchair users</strong>. Findings are directional for reach and interaction, not a substitute for testing with wheelchair users.
+        </div>
+
+        <div class="subsection">
+          <h3>Method snapshot</h3>
+          <ul class="wk10-list">
+            <li><strong>Participants:</strong> 3 people seated in rolling office chairs</li>
+            <li><strong>Prototype:</strong> cardboard Wizard-of-Oz SpinShelf (teammate rotated by hand)</li>
+            <li><strong>Tasks:</strong> 5 seated-reach tasks with the prototype</li>
+          </ul>
+        </div>
+
+        <div class="subsection">
+          <h3>Score summary</h3>
+          <p class="measure">Overall average <strong>4.33 / 5</strong>. “Easier than a high shelf” and usefulness were strongest; speed was the lowest score.</p>
+
+          <div class="score-bars" aria-label="Average scores out of 5">
+            <div class="score-bar">
+              <span class="score-bar-label">Overall average</span>
+              <div class="score-bar-track"><div class="score-bar-fill" style="width:86.6%"></div></div>
+              <span class="score-bar-value">4.33</span>
+            </div>
+            <div class="score-bar">
+              <span class="score-bar-label">Easier than high shelf</span>
+              <div class="score-bar-track"><div class="score-bar-fill" style="width:100%"></div></div>
+              <span class="score-bar-value">5.0</span>
+            </div>
+            <div class="score-bar">
+              <span class="score-bar-label">Usefulness</span>
+              <div class="score-bar-track"><div class="score-bar-fill" style="width:100%"></div></div>
+              <span class="score-bar-value">5.0</span>
+            </div>
+            <div class="score-bar">
+              <span class="score-bar-label">Trust</span>
+              <div class="score-bar-track"><div class="score-bar-fill" style="width:80%"></div></div>
+              <span class="score-bar-value">4.0</span>
+            </div>
+            <div class="score-bar">
+              <span class="score-bar-label">Speed</span>
+              <div class="score-bar-track"><div class="score-bar-fill" style="width:74%"></div></div>
+              <span class="score-bar-value">3.7</span>
+            </div>
+          </div>
+
+          <div class="table-wrap">
+            <table class="score-table">
+              <thead>
+                <tr>
+                  <th scope="col">Measure</th>
+                  <th scope="col">Average ( / 5)</th>
+                  <th scope="col">Notes</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Overall</td>
+                  <td>4.33</td>
+                  <td>Across rated items</td>
+                </tr>
+                <tr>
+                  <td>Easier than high shelf</td>
+                  <td>5.0</td>
+                  <td>All participants</td>
+                </tr>
+                <tr>
+                  <td>Usefulness</td>
+                  <td>5.0</td>
+                  <td>All participants</td>
+                </tr>
+                <tr>
+                  <td>Trust</td>
+                  <td>4.0</td>
+                  <td>Needs clearer safety features</td>
+                </tr>
+                <tr>
+                  <td>Speed</td>
+                  <td>3.7</td>
+                  <td>Lowest score; faster motion felt unsafe</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="subsection">
+          <h3>Quote</h3>
+          <div class="quote-grid">
+            <blockquote class="quote-card">
+              <p>“Everything just comes around to you.”</p>
+              <footer>— P1</footer>
+            </blockquote>
+          </div>
+        </div>
+
+        <div class="subsection">
+          <h3>Issues observed</h3>
+          <ul class="wk10-list">
+            <li>2 of 3 participants leaned forward to reach a mug through the opening</li>
+            <li>Button direction was unclear</li>
+            <li>Faster speed felt unsafe</li>
+            <li>Trust depends on visible safety features</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="design-changes" class="section section--alt">
+      <div class="container">
+        <header class="section-header">
+          <h2>Design changes from testing</h2>
+          <p>Changes we are carrying into the next prototype iteration.</p>
+        </header>
+        <ul class="wk10-list">
+          <li>Wider opening, placed closer to the user</li>
+          <li>Bigger front buttons with arrows and labels</li>
+          <li>Slow default speed with soft start / soft stop, plus speed control</li>
+          <li>Emergency stop (e-stop)</li>
+          <li>Obstruction sensor</li>
+          <li>Manual backup so the shelf can still be turned if power fails</li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="container">
+      <nav class="story-nav" aria-label="Continue reading">
+        <a class="story-prev" href="prototyping.html">
+          <span class="story-dir">Previous</span>
+          <span>Prototyping</span>
+        </a>
+        <a class="story-next" href="video.html">
+          <span class="story-dir">Next</span>
+          <span>Video</span>
+        </a>
+      </nav>
+    </div>
   </main>
 
   <footer class="site-footer">
-    <div class="container">
+    <div class="container footer-inner">
       <p>DES INV 15 · Design Methodology · Fall 2026 · UC Berkeley · SpinShelf</p>
+      <nav class="footer-nav" aria-label="Secondary">
+        <a href="archive.html">Archive</a>
+        <a href="plan.html">Project plan</a>
+      </nav>
     </div>
   </footer>
 </body>

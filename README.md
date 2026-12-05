@@ -1,28 +1,29 @@
 # DES INV 15 Project Site: SpinShelf
 
-Static multi-page site for UC Berkeley **DES INV 15** (Fall 2026).
+Static multi-page site for UC Berkeley **DES INV 15** (Fall 2026). Live: https://everyday-reach.vercel.app
 
 ## Pages
 
-1. `index.html` — Overview (hero, Week 12 latest card, team, topic, problem, HMW, persona)
-2. `research.html` — Abstract laddering, creative matrix, value proposition, competitor map, business model
-3. `design.html` — Prototyping timeline, improved concept & 3D model, sketches & storyboards
-4. `testing.html` — Concept test plan (and results when available)
-5. `plan.html` — Current project plan + weekly updates (12 → 11 → 10 → Week 7 archive plan)
-6. `archive.html` — Week 9 presentation + earlier older-adult references
+1. `index.html` — Overview (hero, video placeholder, problem, how it works, explore cards, team)
+2. `research.html` — Persona, abstract laddering, creative matrix, value proposition, business model, competitor map
+3. `design.html` — Sketches, storyboards, improved concept
+4. `prototyping.html` — Prototyping timeline, 3D model (click-to-interact), demo video placeholder
+5. `testing.html` — Concept test plan + proxy seated-reach results
+6. `video.html` — Team 15_SpinShelf video (Drive link + embed placeholder)
+7. `team.html` — Team
+8. `plan.html` — Project plan (footer / Archive link; not in primary nav)
+9. `archive.html` — Earlier older-adult direction, Week 9 presentation, references
 
-Shared: `styles.css`, `site.js` (mobile menu + old hash redirects).
+Shared: `styles.css`, `site.js` (mobile menu, model embed arming, old hash redirects), `vercel.json` (asset redirects).
 
 ## Assets
 
-- `images/` — team photos, creative matrix, abstract ladder PDF
+- `images/` — team photos, creative matrix, abstract ladder PDF, persona PDF
 - `assets/wk10/` — sketches, presentation, review/test-plan/gantt PDFs
 - `assets/wk11/` — VPC boards, project plan images/PDF, low-fi prototype photo
-- `assets/wk12/` — business model canvas PNG/PDF, competitor map PNG/PDF, CAD parts image/ZIP, concept views & storyboard PNGs
-- `spinshelf-3d.html` — interactive 3D concept model
-- `screenshot-model-demo.png` — model demo screenshot (repo root)
-
-Missing optional files are omitted from the page (no broken placeholders): `3d-print.jpg`, `servo-test.jpg`.
+- `assets/wk12/` — business model, competitor map, CAD parts/ZIP, concept views & storyboard
+- `assets/final/` — final prototype photos when available (empty = hidden on site)
+- `spinshelf-3d.html` — interactive 3D concept model (click-to-interact; plain wheel scrolls the page)
 
 ## Preview
 

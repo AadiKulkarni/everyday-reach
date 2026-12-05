@@ -1,4 +1,32 @@
 {
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/spinshelf-concept-views.png",
+      "destination": "/assets/wk12/spinshelf-concept-views.png",
+      "permanent": true
+    },
+    {
+      "source": "/spinshelf-storyboard-v2.png",
+      "destination": "/assets/wk12/spinshelf-storyboard-v2.png",
+      "permanent": true
+    },
+    {
+      "source": "/prototyping",
+      "destination": "/prototyping.html",
+      "permanent": false
+    },
+    {
+      "source": "/video",
+      "destination": "/video.html",
+      "permanent": false
+    },
+    {
+      "source": "/team",
+      "destination": "/team.html",
+      "permanent": false
+    }
+  ],
+  "rewrites": []
 }

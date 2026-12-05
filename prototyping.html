@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SpinShelf · Prototyping</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav site-nav" aria-label="Primary">
+      <a class="nav-brand" href="index.html">SpinShelf</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav-links">Menu</button>
+      <ul id="site-nav-links" class="nav-links site-nav-links">
+        <li><a href="index.html">Overview</a></li>
+        <li><a href="research.html">Research</a></li>
+        <li><a href="design.html">Design</a></li>
+        <li><a href="prototyping.html" class="is-active">Prototyping</a></li>
+        <li><a href="testing.html">Testing</a></li>
+        <li><a href="video.html">Video</a></li>
+        <li><a href="team.html">Team</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <nav class="on-this-page" aria-label="On this page">
+    <div class="container">
+      <p class="otp-label">On this page</p>
+      <ul>
+        <li><a href="#timeline">Timeline</a></li>
+        <li><a href="#model3d">3D model</a></li>
+        <li><a href="#demo-video">Demo video</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="main">
+    <section class="page-intro section">
+      <div class="container">
+        <h1>Prototyping</h1>
+        <p>From early robotic-arm ideas to cardboard Wizard-of-Oz, CAD at 1:8, print and electronics, and the interactive concept model.</p>
+      </div>
+    </section>
+
+    <section id="timeline" class="section section--alt">
+      <div class="container">
+        <header class="section-header">
+          <h2>Prototyping timeline</h2>
+          <p>One stage at a time: what we built and what we learned.</p>
+        </header>
+
+        <ol class="proto-timeline" id="prototyping">
+          <li class="proto-stage">
+            <div class="proto-marker" aria-hidden="true">1</div>
+            <div class="proto-body">
+              <p class="badge badge-done">Early exploration</p>
+              <h3>Robotic arm exploration</h3>
+              <p><strong>What we built:</strong> Concept directions around a robotic arm for reaching and fetching kitchen items.</p>
+              <p><strong>What we learned:</strong> Too complex for the course timeline and reliability goals. We dropped the arm and pivoted to a simpler rotating-shelf idea after critique and feasibility checks.</p>
+            </div>
+          </li>
+
+          <li class="proto-stage">
+            <div class="proto-marker" aria-hidden="true">2</div>
+            <div class="proto-body">
+              <p class="badge badge-done">Week 10</p>
+              <h3>Sketches &amp; storyboards</h3>
+              <p><strong>What we built:</strong> Concept sketches and interaction storyboards exploring cabinet reach and a motorized rotating section.</p>
+              <p><strong>What we learned:</strong> A push-button panel at seated reach and a front opening were clearer to communicate than a free-roaming arm.</p>
+              <div class="sketch-grid">
+                <figure class="figure sketch-card">
+                  <a class="sketch-link" href="assets/wk10/spinshelf-sketches-1.png" target="_blank" rel="noopener noreferrer">
+                    <img src="assets/wk10/spinshelf-sketches-1.png" alt="SpinShelf ecological concept storyboard sketches" />
+                  </a>
+                  <figcaption>Week 10 concept sketches</figcaption>
+                </figure>
+                <figure class="figure sketch-card">
+                  <a class="sketch-link" href="assets/wk10/spinshelf-sketches-2.png" target="_blank" rel="noopener noreferrer">
+                    <img src="assets/wk10/spinshelf-sketches-2.png" alt="Interaction storyboard of using SpinShelf push-button panel" />
+                  </a>
+                  <figcaption>Interaction storyboard</figcaption>
+                </figure>
+                <figure class="figure sketch-card">
+                  <a class="sketch-link" href="assets/wk10/spinshelf-sketches-3.png" target="_blank" rel="noopener noreferrer">
+                    <img src="assets/wk10/spinshelf-sketches-3.png" alt="Assistive motorized cabinet concept drawings for SpinShelf" />
+                  </a>
+                  <figcaption>Mechanism / form sketches</figcaption>
+                </figure>
+              </div>
+            </div>
+          </li>
+
+          <li class="proto-stage">
+            <div class="proto-marker" aria-hidden="true">3</div>
+            <div class="proto-body">
+              <p class="badge badge-done">Week 10–11</p>
+              <h3>Cardboard Wizard-of-Oz</h3>
+              <p><strong>What we built:</strong> Look-like cardboard model at seated reach height with labeled paper buttons. Function-like: a teammate rotates the shelf by hand when a button is pressed.</p>
+              <p><strong>What we learned:</strong> We could test interaction, trust, and reach before committing to servos and a printed body.</p>
+              <figure class="figure figure--prototype">
+                <a class="sketch-link" href="assets/wk11/lowfi-prototype.jpg" target="_blank" rel="noopener noreferrer">
+                  <img src="assets/wk11/lowfi-prototype.jpg" alt="Rapid low-fidelity cardboard SpinShelf prototype with a rotating compartment reached through the front opening" />
+                </a>
+                <figcaption>Rapid low-fidelity cardboard prototype (Week 10–11).</figcaption>
+              </figure>
+            </div>
+          </li>
+
+          <li class="proto-stage">
+            <div class="proto-marker" aria-hidden="true">4</div>
+            <div class="proto-body">
+              <p class="badge badge-done">Week 12</p>
+              <h3>Improved concept</h3>
+              <p><strong>What we built:</strong> Refined seated-reach height, armrest-height buttons, open knee space, section motors, and safety features in a compact freestanding unit for wheelchair users.</p>
+              <p><strong>What we learned:</strong> Locking the audience to wheelchair users clarified height, knee clearance, and control placement.</p>
+              <div class="sketch-grid sketch-grid--wide">
+                <figure class="figure sketch-card">
+                  <a class="sketch-link" href="assets/wk12/spinshelf-concept-views.png" target="_blank" rel="noopener noreferrer">
+                    <img src="assets/wk12/spinshelf-concept-views.png" alt="Four views of the improved SpinShelf concept with a wheelchair user at the cabinet" loading="lazy" />
+                  </a>
+                  <figcaption>Improved concept views</figcaption>
+                </figure>
+                <figure class="figure sketch-card">
+                  <a class="sketch-link" href="assets/wk12/spinshelf-storyboard-v2.png" target="_blank" rel="noopener noreferrer">
+                    <img src="assets/wk12/spinshelf-storyboard-v2.png" alt="Updated storyboard of Margaret using SpinShelf to get a mug" loading="lazy" />
+                  </a>
+                  <figcaption>Updated interaction storyboard</figcaption>
+                </figure>
+              </div>
+            </div>
+          </li>
+
+          <li class="proto-stage">
+            <div class="proto-marker" aria-hidden="true">5</div>
+            <div class="proto-body">
+              <p class="badge badge-done">CAD</p>
+              <h3>CAD at 1:8 scale</h3>
+              <p><strong>What we built:</strong> Parametric CAD of SpinShelf parts at <strong>1:8 scale</strong> for 3D-printed body exploration.</p>
+              <p><strong>What we learned:</strong> Parts modeling made enclosure and carousel geometry concrete enough to print and discuss electronics mounting.</p>
+              <figure class="figure">
+                <a class="sketch-link" href="assets/wk12/spinshelf-cad-parts.png" target="_blank" rel="noopener noreferrer">
+                  <img src="assets/wk12/spinshelf-cad-parts.png" alt="SpinShelf CAD parts shown for the parametric 1:8 scale model" />
+                </a>
+                <figcaption>SpinShelf CAD parts (parametric 1:8 scale)</figcaption>
+              </figure>
+              <p class="download-row">
+                <a class="btn-download" href="assets/wk12/SpinShelf_CAD.zip">Download CAD (ZIP)</a>
+              </p>
+            </div>
+          </li>
+
+          <li class="proto-stage">
+            <div class="proto-marker" aria-hidden="true">6</div>
+            <div class="proto-body">
+              <p class="badge badge-progress">Build</p>
+              <h3>3D print + electronics</h3>
+              <p><strong>What we built:</strong> 3D-printed body exploration plus electronics with an <strong>Arduino Uno</strong>, <strong>SG90</strong> servo, and buttons for section control.</p>
+              <p><strong>What we learned:</strong> Planning the body and the motor separately left no clear servo mount on the first print.</p>
+              <div class="callout-note">
+                Photos from <code>assets/final/</code> will appear here when present. That folder is currently empty, so no broken image tags are shown.
+              </div>
+              <div class="lesson-callout">
+                <strong>Lesson</strong>
+                We designed the body and the motor separately, so the first print had no place to mount the servo. Next time we'd plan moving parts into the CAD from the start.
+              </div>
+            </div>
+          </li>
+
+          <li class="proto-stage">
+            <div class="proto-marker" aria-hidden="true">7</div>
+            <div class="proto-body">
+              <p class="badge badge-progress">Final</p>
+              <h3>Final prototype + demo video</h3>
+              <p><strong>What we built:</strong> Working prototype direction with servo-driven rotation and push-button control, documented in the project video.</p>
+              <p><strong>What we learned:</strong> Safety behaviors (slow speed, soft start/stop, clear labeling) matter as much as getting the shelf to turn.</p>
+              <p class="download-row">
+                <a class="btn-download" href="video.html">Open video page</a>
+                <a class="btn-download" href="https://drive.google.com/file/d/1UwBxzuTsGmmg3-e-brvjsv_yBIe2vVmx/view?usp=share_link" target="_blank" rel="noopener noreferrer">Drive demo video</a>
+              </p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="model3d" class="section">
+      <div class="container">
+        <header class="section-header">
+          <h2>Interactive 3D concept model</h2>
+          <p>Click the model to interact. Plain scrolling over it keeps moving the page; Ctrl/Cmd + scroll zooms.</p>
+        </header>
+        <p class="measure">
+          Drag to rotate after click-to-interact. The walkthrough plays on load: Margaret presses the Mugs button on the panel by her armrest and the carousel turns that section to the front. Dimensions in the model are working assumptions, not tested values.
+        </p>
+        <div class="model-frame" data-model-embed>
+          <iframe
+            src="spinshelf-3d.html"
+            title="Interactive 3D concept model of SpinShelf"
+            loading="lazy"
+          ></iframe>
+          <button type="button" class="model-interact-overlay">
+            <span>Click to interact with the 3D model · plain scroll keeps moving the page</span>
+          </button>
+        </div>
+        <p class="download-row">
+          <a class="btn-download" href="spinshelf-3d.html" target="_blank" rel="noopener noreferrer">Open the 3D model in a new tab</a>
+          <a class="btn-download" href="assets/wk12/SpinShelf_CAD.zip">Download CAD (ZIP)</a>
+        </p>
+      </div>
+    </section>
+
+    <section id="demo-video" class="section section--alt">
+      <div class="container">
+        <header class="section-header">
+          <h2>Demo video</h2>
+          <p>Same Team 15_SpinShelf placeholder used on the Video page.</p>
+        </header>
+        <div class="video-shell">
+          <div class="video-placeholder" role="group" aria-label="Video placeholder for Team 15_SpinShelf">
+            <div>
+              <span class="video-badge">Placeholder embed</span>
+              <h3>Team 15_SpinShelf</h3>
+              <p>No YouTube ID invented. Use the Drive link until a public embed works.</p>
+              <p class="download-row" style="justify-content:center">
+                <a class="btn-download" href="https://drive.google.com/file/d/1UwBxzuTsGmmg3-e-brvjsv_yBIe2vVmx/view?usp=share_link" target="_blank" rel="noopener noreferrer">Open Drive video</a>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <nav class="story-nav" aria-label="Continue reading">
+        <a class="story-prev" href="design.html">
+          <span class="story-dir">Previous</span>
+          <span>Design</span>
+        </a>
+        <a class="story-next" href="testing.html">
+          <span class="story-dir">Next</span>
+          <span>Testing</span>
+        </a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>DES INV 15 · Design Methodology · Fall 2026 · UC Berkeley · SpinShelf</p>
+      <nav class="footer-nav" aria-label="Secondary">
+        <a href="archive.html">Archive</a>
+        <a href="plan.html">Project plan</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
