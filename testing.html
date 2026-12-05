@@ -35,7 +35,13 @@
       <ul>
         <li><a href="#concept-test">Concept test plan</a></li>
         <li><a href="#test-results">Results</a></li>
+        <li><a href="#overall-scores">Overall</a></li>
+        <li><a href="#task-ease">Task ease</a></li>
+        <li><a href="#survey-scores">Survey</a></li>
+        <li><a href="#quotes">Quotes</a></li>
+        <li><a href="#key-findings">Key findings</a></li>
         <li><a href="#design-changes">Design changes</a></li>
+        <li><a href="#next-step">Next step</a></li>
       </ul>
     </div>
   </nav>
@@ -65,134 +71,215 @@
     </section>
 
     <section id="test-results" class="section">
-      <div class="container">
+      <div id="results" class="container">
         <header class="section-header">
           <h2>Results</h2>
-          <p>Proxy seated-reach sessions with the cardboard Wizard-of-Oz prototype.</p>
         </header>
 
-        <div class="callout-note">
-          <strong>Important limitation:</strong> We tested with <strong>3 participants in rolling office chairs</strong> to simulate seated reach.
-          These were <strong>not wheelchair users</strong>. Findings are directional for reach and interaction, not a substitute for testing with wheelchair users.
+        <div class="callout-note" role="note">
+          <strong>Format limitation:</strong>
+          3 participants, each seated in a rolling office chair to simulate seated reach.
+          None were wheelchair users.
+          Cardboard prototype, Wizard-of-Oz (teammate rotated shelf by hand when button pressed).
+          5 tasks.
         </div>
 
-        <div class="subsection">
-          <h3>Method snapshot</h3>
-          <ul class="wk10-list">
-            <li><strong>Participants:</strong> 3 people seated in rolling office chairs</li>
-            <li><strong>Prototype:</strong> cardboard Wizard-of-Oz SpinShelf (teammate rotated by hand)</li>
-            <li><strong>Tasks:</strong> 5 seated-reach tasks with the prototype</li>
-          </ul>
-        </div>
-
-        <div class="subsection">
-          <h3>Score summary</h3>
-          <p class="measure">Overall average <strong>4.33 / 5</strong>. “Easier than a high shelf” and usefulness were strongest; speed was the lowest score.</p>
-
-          <div class="score-bars" aria-label="Average scores out of 5">
+        <div class="subsection" id="overall-scores">
+          <h3>Overall</h3>
+          <p>
+            Ratings 4, 4, 5 → average <strong>4.33/5</strong>.
+            All completed every task.
+          </p>
+          <div class="score-bars" aria-label="Overall average out of 5">
             <div class="score-bar">
               <span class="score-bar-label">Overall average</span>
               <div class="score-bar-track"><div class="score-bar-fill" style="width:86.6%"></div></div>
               <span class="score-bar-value">4.33</span>
             </div>
+          </div>
+        </div>
+
+        <div class="subsection" id="task-ease">
+          <h3>Task ease (avg/5)</h3>
+          <div class="score-bars" aria-label="Task ease averages out of 5">
             <div class="score-bar">
-              <span class="score-bar-label">Easier than high shelf</span>
+              <span class="score-bar-label">Get the cinnamon</span>
+              <div class="score-bar-track"><div class="score-bar-fill" style="width:94%"></div></div>
+              <span class="score-bar-value">4.7</span>
+            </div>
+            <div class="score-bar">
+              <span class="score-bar-label">Grab mug from back</span>
+              <div class="score-bar-track"><div class="score-bar-fill" style="width:86%"></div></div>
+              <span class="score-bar-value">4.3</span>
+            </div>
+            <div class="score-bar">
+              <span class="score-bar-label">Put a jar back</span>
+              <div class="score-bar-track"><div class="score-bar-fill" style="width:94%"></div></div>
+              <span class="score-bar-value">4.7</span>
+            </div>
+            <div class="score-bar">
+              <span class="score-bar-label">Compare with high shelf</span>
               <div class="score-bar-track"><div class="score-bar-fill" style="width:100%"></div></div>
               <span class="score-bar-value">5.0</span>
             </div>
             <div class="score-bar">
-              <span class="score-bar-label">Usefulness</span>
-              <div class="score-bar-track"><div class="score-bar-fill" style="width:100%"></div></div>
-              <span class="score-bar-value">5.0</span>
-            </div>
-            <div class="score-bar">
-              <span class="score-bar-label">Trust</span>
-              <div class="score-bar-track"><div class="score-bar-fill" style="width:80%"></div></div>
-              <span class="score-bar-value">4.0</span>
-            </div>
-            <div class="score-bar">
-              <span class="score-bar-label">Speed</span>
+              <span class="score-bar-label">React to different speeds</span>
               <div class="score-bar-track"><div class="score-bar-fill" style="width:74%"></div></div>
               <span class="score-bar-value">3.7</span>
             </div>
           </div>
-
           <div class="table-wrap">
             <table class="score-table">
               <thead>
                 <tr>
-                  <th scope="col">Measure</th>
-                  <th scope="col">Average ( / 5)</th>
-                  <th scope="col">Notes</th>
+                  <th scope="col">Task</th>
+                  <th scope="col">Average (/5)</th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
-                  <td>Overall</td>
-                  <td>4.33</td>
-                  <td>Across rated items</td>
+                  <td>Get the cinnamon</td>
+                  <td>4.7</td>
                 </tr>
                 <tr>
-                  <td>Easier than high shelf</td>
+                  <td>Grab mug from back</td>
+                  <td>4.3</td>
+                </tr>
+                <tr>
+                  <td>Put a jar back</td>
+                  <td>4.7</td>
+                </tr>
+                <tr>
+                  <td>Compare with high shelf</td>
                   <td>5.0</td>
-                  <td>All participants</td>
                 </tr>
                 <tr>
-                  <td>Usefulness</td>
-                  <td>5.0</td>
-                  <td>All participants</td>
-                </tr>
-                <tr>
-                  <td>Trust</td>
-                  <td>4.0</td>
-                  <td>Needs clearer safety features</td>
-                </tr>
-                <tr>
-                  <td>Speed</td>
+                  <td>React to different speeds</td>
                   <td>3.7</td>
-                  <td>Lowest score; faster motion felt unsafe</td>
                 </tr>
               </tbody>
             </table>
           </div>
         </div>
 
-        <div class="subsection">
-          <h3>Quote</h3>
+        <div class="subsection" id="survey-scores">
+          <h3>Survey (avg/5)</h3>
+          <div class="score-bars" aria-label="Survey averages out of 5">
+            <div class="score-bar">
+              <span class="score-bar-label">Easy to use</span>
+              <div class="score-bar-track"><div class="score-bar-fill" style="width:86%"></div></div>
+              <span class="score-bar-value">4.3</span>
+            </div>
+            <div class="score-bar">
+              <span class="score-bar-label">Trust a motorized cabinet</span>
+              <div class="score-bar-track"><div class="score-bar-fill" style="width:80%"></div></div>
+              <span class="score-bar-value">4.0</span>
+            </div>
+            <div class="score-bar">
+              <span class="score-bar-label">Feel safe</span>
+              <div class="score-bar-track"><div class="score-bar-fill" style="width:94%"></div></div>
+              <span class="score-bar-value">4.7</span>
+            </div>
+            <div class="score-bar">
+              <span class="score-bar-label">Useful vs. current cabinets</span>
+              <div class="score-bar-track"><div class="score-bar-fill" style="width:100%"></div></div>
+              <span class="score-bar-value">5.0</span>
+            </div>
+            <div class="score-bar">
+              <span class="score-bar-label">Likely to use at home</span>
+              <div class="score-bar-track"><div class="score-bar-fill" style="width:86%"></div></div>
+              <span class="score-bar-value">4.3</span>
+            </div>
+            <div class="score-bar">
+              <span class="score-bar-label">Likely to buy</span>
+              <div class="score-bar-track"><div class="score-bar-fill" style="width:74%"></div></div>
+              <span class="score-bar-value">3.7</span>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table class="score-table">
+              <thead>
+                <tr>
+                  <th scope="col">Survey item</th>
+                  <th scope="col">Average (/5)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Easy to use</td>
+                  <td>4.3</td>
+                </tr>
+                <tr>
+                  <td>Trust a motorized cabinet</td>
+                  <td>4.0</td>
+                </tr>
+                <tr>
+                  <td>Feel safe</td>
+                  <td>4.7</td>
+                </tr>
+                <tr>
+                  <td>Useful vs. current cabinets</td>
+                  <td>5.0</td>
+                </tr>
+                <tr>
+                  <td>Likely to use at home</td>
+                  <td>4.3</td>
+                </tr>
+                <tr>
+                  <td>Likely to buy</td>
+                  <td>3.7</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="subsection" id="quotes">
+          <h3>Quotes</h3>
           <div class="quote-grid">
             <blockquote class="quote-card">
-              <p>“Everything just comes around to you.”</p>
+              <p>“I liked that I didn't have to reach into the back. Everything just comes around to you.”</p>
               <footer>— P1</footer>
+            </blockquote>
+            <blockquote class="quote-card">
+              <p>“The faster speed made me nervous because I thought something might fall over.”</p>
+              <footer>— P2</footer>
+            </blockquote>
+            <blockquote class="quote-card">
+              <p>“I like that you just press a button and the item comes to you. It's really simple.”</p>
+              <footer>— P3</footer>
             </blockquote>
           </div>
         </div>
 
-        <div class="subsection">
-          <h3>Issues observed</h3>
+        <div class="subsection" id="key-findings">
+          <h3>Key findings</h3>
+          <ol class="wk10-list">
+            <li>Bringing items forward works, but 2 of 3 still leaned forward for the mug, and P2 moved their chair closer.</li>
+            <li>Button direction wasn't obvious the first time.</li>
+            <li>Speed was the lowest-scoring task.</li>
+            <li>Trust depends on safety features: P1 wanted a stop button, P2 auto-stop, P3 a manual backup.</li>
+            <li>Expected price $80–200.</li>
+          </ol>
+        </div>
+
+        <div class="subsection" id="design-changes">
+          <h3>Design changes</h3>
           <ul class="wk10-list">
-            <li>2 of 3 participants leaned forward to reach a mug through the opening</li>
-            <li>Button direction was unclear</li>
-            <li>Faster speed felt unsafe</li>
-            <li>Trust depends on visible safety features</li>
+            <li>Wider opening closer to the user</li>
+            <li>Larger front buttons with direction arrows and labels</li>
+            <li>Slow default rotation with soft start/stop plus speed control</li>
+            <li>Emergency stop button</li>
+            <li>Obstruction sensor</li>
+            <li>Manual backup if power fails</li>
+            <li>Keep knee clearance</li>
           </ul>
         </div>
-      </div>
-    </section>
 
-    <section id="design-changes" class="section section--alt">
-      <div class="container">
-        <header class="section-header">
-          <h2>Design changes from testing</h2>
-          <p>Changes we are carrying into the next prototype iteration.</p>
-        </header>
-        <ul class="wk10-list">
-          <li>Wider opening, placed closer to the user</li>
-          <li>Bigger front buttons with arrows and labels</li>
-          <li>Slow default speed with soft start / soft stop, plus speed control</li>
-          <li>Emergency stop (e-stop)</li>
-          <li>Obstruction sensor</li>
-          <li>Manual backup so the shelf can still be turned if power fails</li>
-        </ul>
+        <div class="subsection" id="next-step">
+          <h3>Next step</h3>
+          <p>Test with actual wheelchair users.</p>
+        </div>
       </div>
     </section>
 
